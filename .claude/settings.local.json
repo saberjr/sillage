@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__PDF__By_Anthropic___read_pdf_bytes",
+      "mcp__PDF__By_Anthropic___display_pdf",
+      "Bash(npm --version)",
+      "Bash(python3 -c \"import sys,csv; [print\\(row\\) for row in csv.reader\\(sys.stdin\\)]\")",
+      "Bash(python3 -c ':*)",
+      "Bash(pip3 install:*)",
+      "Bash(python3 -m venv /tmp/pdfvenv)",
+      "Bash(/tmp/pdfvenv/bin/pip install:*)",
+      "Bash(/tmp/pdfvenv/bin/python3 -c ':*)",
+      "Bash(npx create-expo-app@latest sillage --template blank-typescript)",
+      "Bash(npx expo:*)",
+      "Bash(npm install:*)",
+      "Bash(npx tsc:*)",
+      "Bash(npx jest:*)",
+      "Bash(ls /Users/abdullahsaber/Documents/Claude/Sillage/sillage/*.config* /Users/abdullahsaber/Documents/Claude/Sillage/sillage/babel*)",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\(json.dumps\\(d.get\\('jest', {}\\), indent=2\\)\\)\")",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(npx eas-cli:*)"
+    ]
+  }
+}
