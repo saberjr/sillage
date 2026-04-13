@@ -111,6 +111,14 @@ npx eas-cli build --platform all --profile production
 
 > EAS free tier: 30 builds/month. Create an account at [expo.dev](https://expo.dev).
 
+## Tests
+
+```bash
+npm test
+```
+
+Covers `scorer.ts` and `questions.ts` — scoring logic and question/choice schema validation.
+
 ## Dataset
 
 `src/data/fragrances.ts` contains 150 fragrances filtered from `fra_cleaned.csv`:
